@@ -1,0 +1,43 @@
+/* CSS for Company component */
+
+.company {
+  font-family: Arial, sans-serif;
+  color: #333;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.company h2 {
+  font-size: 1.2em;
+  color: #333;
+  margin: 0.5em 0;
+}
+
+.company h4 {
+  font-size: 1em;
+  color: #555;
+  margin: 0;
+  padding-left: 10px;
+  display: inline;
+}
+
+.company-name,
+.company-address,
+.company-number,
+.company-mail {
+  display: flex;
+  align-items: center;
+}
+
+.company-name h4,
+.company-address h4,
+.company-number h4,
+.company-mail h4 {
+  margin-left: 10px;
+  font-weight: normal;
+}
